@@ -23,12 +23,5 @@ Example:
     ;; ^ take-mvar blocks if there is no value put in the mvar
     {:status 500 :body (.getMessage exception) :headers {}}
     ;; else
-    {:status 200 :body (serialize-user-info @value-atom) :headers {}}))
-```
-
-
-    
-
-
-)    
+    {:status 200 :body (serialize-user-info @value-atom) :headers {}})))
 ```
