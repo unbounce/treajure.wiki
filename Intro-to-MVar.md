@@ -6,6 +6,8 @@ The interface is really similar to the one found on the interface of [BlockingQu
 
 Example:
 
+> Converting an Async Request Handler into a Sync one using MVar + Atom
+
 ```clojure
 (defn ring-app [req]
   (let [finish-mvar (empty-mvar)
