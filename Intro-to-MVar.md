@@ -1,5 +1,3 @@
-# MVar
-
 MVar is a concurrency tool implemented originally in [Haskell](http://chimera.labs.oreilly.com/books/1230000000929/ch07.html). This abstraction allows to synchronize values between threads, normal use cases involve a producer/consumer scenario.
 
 The interface is really similar to the one found on the interface of [BlockingQueue](http://docs.oracle.com/javase/7/docs/api/java/util/concurrent/BlockingQueue.html), with a size of 1.
