@@ -1,3 +1,3 @@
 Welcome to the treajure wiki!
 
-[[MVar]]
+[[Intro to MVar]]
